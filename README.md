@@ -4,6 +4,18 @@ A small web tool for **propagation of uncertainty (POU)** in expressions: you en
 
 **Live app:** [https://jatizon.github.io/uncertainty-propagation-calculator/](https://jatizon.github.io/uncertainty-propagation-calculator/)
 
+## Features
+
+- Parses arithmetic expressions with `+ - * /`, parentheses, and `exp/ln/log/sin/cos/tan`
+- Propagates uncertainty with the first-order formula, using numerical partial derivatives
+- Rounds the result so the uncertainty has one or two significant figures
+- Keeps a history of expressions and lets you copy the full result, only the value, or only the error
+- Runs entirely in the browser — no server
+
+## Tech stack
+
+Vanilla JavaScript (ES modules) · HTML · CSS
+
 ---
 
 ## How to use it
